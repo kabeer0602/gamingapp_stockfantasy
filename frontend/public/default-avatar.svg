@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle -->
+  <rect width="128" height="128" rx="64" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Inner Ring -->
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  
+  <!-- User Head -->
+  <circle cx="64" cy="49" r="21" fill="url(#avatarGrad)" filter="url(#shadow)"/>
+  
+  <!-- User Shoulders / Bust -->
+  <path d="M26 112 C 26 87, 42 78, 64 78 C 86 78, 102 87, 102 112 Z" fill="url(#avatarGrad)" filter="url(#shadow)"/>
+</svg>
